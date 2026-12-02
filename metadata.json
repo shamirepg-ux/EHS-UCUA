@@ -1,0 +1,6 @@
+{
+  "name": "U SEE U ACT — Site Safety & Health",
+  "description": "Construction site safety observation, subcontractor corrective action tracking, and Daily, Weekly & Monthly PDF and Word reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
